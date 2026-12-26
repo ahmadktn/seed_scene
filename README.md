@@ -25,6 +25,45 @@ seed_scene/
 
 ---
 
+## Team (Group 2, SWE4206)
+
+Model: IBM Granite 3.3 2B Instruct (Apache 2.0). Project: AI Visual Prompt & Storyboard Assistant.
+
+| Name | Reg No | GitHub username | Subteam | Role |
+|---|---|---|---|---|
+| Abdullahi Abdurrazaq Nakore | CST/22/SWE/00803 | [username] | Product & Project Management | Project Manager (Subteam Lead) |
+| Muhammad Muhammad Lamido | CST/22/SWE/00832 | [username] | Product & Project Management | Product Owner / Product Analyst |
+| Abdulganiyyu Tanimu Hassan | CST/23/SWE/01133 | [username] | Product & Project Management | Product Owner / Product Analyst |
+| Muhammad Awwal Anuhi | CST/22/SWE/00812 | [username] | Product & Project Management | Product Owner / Product Analyst |
+| Ahmad Babangida | CST/22/SWE/00813 | ahmadktn | AI / ML Engineering | Subteam Lead |
+| Majeed | CST/22/SWE/00823 | [username] | AI / ML Engineering | AI/ML Engineer |
+| Abdulhafeez Ibrahim | CST/22/SWE/00822 | [username] | AI / ML Engineering | AI/ML Engineer |
+| Vinatius Chinonso Onuka | CST/22/SWE/00842 | [username] | Frontend / Mobile Engineering | Subteam Lead |
+| Ummuaiman Sabo | CST/22/SWE/00862 | [username] | Frontend / Mobile Engineering | Frontend Engineer |
+| Mahmood Ibrahim Alkali | CST/22/SWE/00863 | [username] | Frontend / Mobile Engineering | Frontend Engineer |
+| Khadijah Sadiq | CST/22/SWE/00843 | [username] | Backend & API Engineering | Subteam Lead |
+| Usman Mustapha Zakari | CST/22/SWE/00853 | [username] | Backend & API Engineering | Backend Engineer |
+| Lawal Abdurrahim Idah | CST/22/SWE/00833 | [username] | Backend & API Engineering | Backend Engineer |
+| Sadiq Yusuf Yunus | CST/22/SWE/00852 | [username] | QA, Testing & DevOps | Subteam Lead |
+| Imran Madaki | [Reg No] | [username] | QA, Testing & DevOps | QA & Test Engineer (Code Reviewer) |
+| Nura Haruna Shuaibu | CST/23/SWE/01132 | [username] | QA, Testing & DevOps | QA & Test Engineer (Code Reviewer) |
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: fork, branch, open a Pull Request into `dev`, get QA approval. Only the course tutor merges into `main`.
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE). The model, IBM Granite 3.3 2B Instruct, is also released under Apache 2.0.
+
+## Running the tests
+
+```bash
+pip install pytest pydantic
+python -m pytest -q
+```
+---
+
 ## Prerequisites
 
 - **Python** `>= 3.13` (see `.python-version`)
