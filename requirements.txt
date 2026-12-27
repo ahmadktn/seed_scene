@@ -1,0 +1,6 @@
+﻿--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+
+gradio==6.34.0
+huggingface-hub==2.8.0
+llama-cpp-python==0.3.38
+pydantic==2.14.4
