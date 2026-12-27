@@ -82,7 +82,7 @@
 #results textarea { background: transparent; color: var(--ink); border: 1px solid transparent; box-shadow: none; border-radius: 4px;
   width: calc(100% + 16px); margin: 0 -8px; padding: 4px 8px; font-size: 16px; line-height: 1.45; }
 /* If the window is made narrower after generating, long text scrolls instead of being cut off. */
-#results textarea { overflow-y: auto !important; }
+#results textarea { overflow-y: auto !important; scrollbar-width: none; }
 #results textarea:hover { border-color: var(--line); }
 #results textarea:focus { border-color: var(--ink); background: var(--field); }
 .gradio-container .title-box textarea { font: 700 24px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; }
