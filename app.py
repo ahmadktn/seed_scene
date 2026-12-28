@@ -9,6 +9,7 @@ import gradio as gr
 
 from ai_core import SUPPORTED_MODES, SUPPORTED_REWRITE_FORMATS, SUPPORTED_STYLES
 from backend import service
+from history_ui import render_history
 from backend.state_exports import (
     build_initial_state,
     export_result,
@@ -132,7 +133,7 @@ with gr.Blocks(title="SeedScene") as demo:
     )
     rewrite_btn.click(on_rewrite, [target, state], [state, status, rewritten, download])
     export_btn.click(on_export, [export_format, state], [status, download])
-
+    render_history(idea, mode, style, state)
 runtime.configure_queue(demo)
 
 if __name__ == "__main__":
