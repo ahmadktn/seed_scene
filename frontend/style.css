@@ -1,0 +1,104 @@
+/* Look of SeedScene.
+   Names starting with # are the elem_id values in app.py; names starting with . are elem_classes. */
+
+/* ---------- 1. Colours (light, then dark) ---------- */
+.gradio-container {
+  --paper: #ffffff; --ink: #1b2327; --soft: #526067; --line: #c9d3d7;
+  --panel: #a4dded; --field: #ffffff; --red: #c22d1b; --red-dark: #9c2010; --red-text: #b32614;
+}
+.dark .gradio-container, .gradio-container.dark {
+  --paper: #11191d; --ink: #eaf2f4; --soft: #a3b4bb; --line: #34444b;
+  --panel: #143f4d; --field: #0f2a33; --red: #d23f2b; --red-dark: #b03020; --red-text: #ff9484;
+}
+
+/* ---------- 2. Undo Gradio's boxes so our own design shows ---------- */
+.gradio-container {
+  --block-background-fill: transparent; --block-border-width: 0px; --block-shadow: none; --block-padding: 0px;
+  --body-text-color: var(--ink); --block-label-text-color: var(--soft); --block-info-text-color: var(--soft);
+  --slider-color: var(--red); --layout-gap: 16px; --form-gap-width: 16px;
+  max-width: none !important; padding: 0 !important; background: var(--paper) !important; color: var(--ink) !important;
+}
+.gradio-container main.contain, .gradio-container .main { padding: 0 !important; max-width: none !important; }
+.gradio-container .form { background: transparent; border: 0; box-shadow: none; overflow: visible; }
+.gradio-container .block { overflow: visible; }
+.gradio-container .prose :is(h1, h2, p) { color: inherit; margin: 0; }
+.gradio-container h1, .gradio-container h2 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; line-height: 1.05; margin: 0; }
+.gradio-container h2 { font-size: 30px !important; }
+
+/* ---------- 3. Top of the page ---------- */
+.top { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between;
+  padding: 20px max(2.5vw, 16px); border-bottom: 1.5px solid var(--ink); }
+.top h1 { font-size: clamp(32px, 4vw, 44px); color: var(--ink); }
+.steps { display: flex; gap: 20px; font-weight: 500; color: var(--soft); }
+.steps span { padding: 4px 0; border-bottom: 3px solid transparent; }
+.steps .on { color: var(--ink); border-color: var(--red); }
+
+/* ---------- 4. Two-part layout: form on the left, result on the right ---------- */
+#layout { display: grid; grid-template-columns: minmax(300px, 360px) minmax(0, 1fr); gap: 0; margin-top: -16px; align-items: stretch !important; min-height: calc(100vh - 135px); }
+#layout > * { min-width: 0 !important; width: auto !important; height: auto !important; align-self: stretch !important; }
+#idea-panel { background: var(--panel); padding: 24px max(2.5vw, 16px) 32px; gap: 20px; }
+#board { padding: 24px max(2.5vw, 16px) 40px; gap: 20px; }
+
+/* ---------- 5. Buttons ---------- */
+.gradio-container button.primary { background: var(--red); color: #fff; border: 0; border-radius: 4px; font-weight: 600; min-height: 46px; }
+.gradio-container button.primary:hover { background: var(--red-dark); }
+.gradio-container button.secondary { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 4px; font-weight: 600; min-height: 44px; }
+.gradio-container button:disabled { opacity: .5; }
+.gradio-container :is(button, input, textarea):focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+#idea-panel button.primary { min-height: 52px; font-size: 18px; }
+
+/* ---------- 6. Idea form ---------- */
+#idea-panel [data-testid="block-info"] { color: var(--ink); font-weight: 600; font-size: 16px; }
+#idea-panel textarea { background: var(--field); color: var(--ink); border: 1.5px solid var(--ink); border-radius: 4px; padding: 12px; font-size: 16px; }
+/* The choices are radio buttons drawn as chips. */
+.chips .wrap { gap: 8px; }
+.chips label { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 4px; min-height: 44px; padding: 0 14px; box-shadow: none; font-size: 16px; }
+.chips label.selected { background: var(--ink); color: var(--paper); }
+.chips label span { margin: 0; padding: 0; }
+.chips label.selected span { color: var(--paper); }
+.chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chips label:has(:focus-visible) { outline: 3px solid var(--red); outline-offset: 2px; }
+#idea-panel .example { font-weight: 400; text-align: left; justify-content: flex-start; border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
+#examples { gap: 8px; }
+#idea-panel .prose { font-size: 16px; }
+#idea-panel input[type="range"] { margin-block: 8px; }
+
+/* ---------- 7. Result ---------- */
+#board-bar { align-items: center; justify-content: space-between; }
+#board-bar > * { flex: 0 1 auto !important; width: auto !important; min-width: 0 !important; }
+#status { border: 1.5px solid var(--line); border-radius: 4px; padding: 10px 14px !important; }
+#status:has(.bad) { border-color: var(--red-text); color: var(--red-text); font-weight: 600; }
+#image-result, #video-result { gap: 20px; }
+.overview { border: 1.5px solid var(--ink); border-width: 1.5px 0; padding: 16px 0; gap: 14px; }
+#image-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px 24px; }
+#image-parts > * { min-width: 0 !important; gap: 12px; }
+.gradio-container #scenes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 28px 24px; }
+.scene h3 { display: flex; justify-content: space-between; margin: 0 0 8px; font: 700 22px/1.1 "Barlow Condensed", "Arial Narrow", sans-serif; }
+.scene h3 span { font: 500 14px/1.6 Barlow, sans-serif; color: var(--soft); }
+.scene { gap: 8px; min-width: 0 !important; }
+#results svg[role="img"] { display: block; width: 100%; border: 2px solid var(--ink); border-radius: 3px; }
+#results [data-testid="block-info"] { color: var(--soft); font-size: 14px; font-weight: 500; margin: 0; }
+/* Text looks like plain text until you point at it, then like a box you can edit. */
+#results textarea { background: transparent; color: var(--ink); border: 1px solid transparent; box-shadow: none; border-radius: 4px;
+  width: calc(100% + 16px); margin: 0 -8px; padding: 4px 8px; font-size: 16px; line-height: 1.45; }
+/* If the window is made narrower after generating, long text scrolls instead of being cut off. */
+#results textarea { overflow-y: auto !important; scrollbar-width: none; }
+#results textarea:hover { border-color: var(--line); }
+#results textarea:focus { border-color: var(--ink); background: var(--field); }
+.gradio-container .title-box textarea { font: 700 24px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; }
+#sketch-note { color: var(--soft); font-size: 14px; }
+/* Rewrite and download */
+.tools [data-testid="block-info"] { margin-bottom: 6px !important; }
+.tools { border-top: 1.5px solid var(--ink); padding-top: 16px; gap: 14px; }
+.tools .chips label, #rewritten textarea { font-size: 16px; }
+#rewritten textarea { border: 1.5px solid var(--line) !important; width: 100% !important; margin: 0 !important; padding: 12px !important; }
+.tools button { align-self: flex-start; width: auto; }
+/* What you see before the first result. It disappears when #results is on the page. */
+#empty .frames { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+#empty .frames div { aspect-ratio: 16 / 9; border: 2px dashed var(--line); border-radius: 3px; }
+#board:has(#results) #empty { display: none; }
+
+/* ---------- 8. Tablets and phones: put the form on top ---------- */
+@media (max-width: 899px) {
+  #layout { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+}
