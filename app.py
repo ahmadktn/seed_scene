@@ -14,6 +14,7 @@ import gradio as gr
 
 from ai_core import SUPPORTED_MODES, SUPPORTED_REWRITE_FORMATS, SUPPORTED_STYLES
 from backend import service
+from history_ui import render_history
 from backend.state_exports import (
     build_initial_state,
     export_result,
@@ -259,6 +260,7 @@ with gr.Blocks(title="SeedScene") as demo:
         gr.on([camera.change, lighting.change], lambda c, l, i=i: draw_sketch(c, l, i), [camera, lighting], sketches[i],
               show_progress="hidden", trigger_mode="always_last")
 
+    render_history(idea, mode, style, state)
 runtime.configure_queue(demo)
 
 if __name__ == "__main__":
