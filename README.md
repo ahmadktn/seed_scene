@@ -41,9 +41,9 @@ Model: IBM Granite 3.3 2B Instruct (Apache 2.0). Project: AI Visual Prompt & Sto
 | Vinatius Chinonso Onuka | CST/22/SWE/00842 | [username] | Frontend / Mobile Engineering | Subteam Lead |
 | Ummuaiman Sabo | CST/22/SWE/00862 | [username] | Frontend / Mobile Engineering | Frontend Engineer |
 | Mahmood Ibrahim Alkali | CST/22/SWE/00863 | [username] | Frontend / Mobile Engineering | Frontend Engineer |
-| Khadijah Sadiq | CST/22/SWE/00843 | [username] | Backend & API Engineering | Subteam Lead |
+| Lawal Abdurrahim Idah | CST/22/SWE/00833 | [username] | Backend & API Engineering | Subteam Lead |
 | Usman Mustapha Zakari | CST/22/SWE/00853 | [username] | Backend & API Engineering | Backend Engineer |
-| Lawal Abdurrahim Idah | CST/22/SWE/00833 | [username] | Backend & API Engineering | Backend Engineer |
+| Khadijah Sadiq | CST/22/SWE/00843 | djhore | Backend & API Engineering | Backend Engineer |
 | Sadiq Yusuf Yunus | CST/22/SWE/00852 | [username] | QA, Testing & DevOps | Subteam Lead |
 | Imran Madaki | [Reg No] | [username] | QA, Testing & DevOps | QA & Test Engineer (Code Reviewer) |
 | Nura Haruna Shuaibu | CST/23/SWE/01132 | [username] | QA, Testing & DevOps | QA & Test Engineer (Code Reviewer) |
